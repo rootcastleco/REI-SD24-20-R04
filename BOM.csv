@@ -1,0 +1,60 @@
+﻿ref,value,kind,package,fit,provenance,note
+X1,CONTROL 4P,block,TerminalBlock_1x04_P5.08mm,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Pin 1 ENA; common anode 5 V; external sink inputs.
+X2,24V / MOTOR 6P,block,TerminalBlock_1x06_P5.08mm,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,"Same source connector pin order; 24 V nominal, 1 A initial phase current. 2 A design goal not a rating."
+R6,330R 1% 0.25W,R,R_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,5 V external sinking interface; source voltage 4.75-5.25 V assumed; verify input waveform.
+R9,1k 1%,R,R_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Open-drain output pullup to local regulated 5 V.
+R5,330R 1% 0.25W,R,R_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,5 V external sinking interface; source voltage 4.75-5.25 V assumed; verify input waveform.
+R8,1k 1%,R,R_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Open-drain output pullup to local regulated 5 V.
+R4,330R 1% 0.25W,R,R_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,5 V external sinking interface; source voltage 4.75-5.25 V assumed; verify input waveform.
+R7,1k 1%,R,R_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Open-drain output pullup to local regulated 5 V.
+U1,TB6600HG,block,HZIP25-P-1.00F_candidate,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Retain Toshiba architecture; package geometry and heat sink remain provisional.
+R1,51k 1%,R,R_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Nominal 40 kHz chop; design range 28-52 kHz.
+R2,12k,R,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,
+C6,100nF,C,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,
+C1,100nF 100V X7R,C,C_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Near VCC_A/PGNDA.
+C3,100nF 100V X7R,C,C_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Near VCC_B/PGNDB.
+C4,470uF 63V 105C,CP,Radial_D12.5_P5_candidate,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,"Low-ESR and ripple-qualified series to be selected. 63 V is component rating, not operating bus."
+D1,SMCJ26A,D,DO-214AB_candidate,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,TVS candidate; not a braking resistor or sustained regenerative clamp. Verify energy and peak VM.
+C2,100nF 16V X7R,C,C_0805,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,VREG bypass per Toshiba. Separate logic converter.
+C5,100nF / 16V,C,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Place at IC1 VCC/GND.
+RSA1,0.22R 1% 2W,R,WSL2816_candidate,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Vishay WSL2816 family candidate; exact order code and mounting/derating to confirm. Short sense return; prototype current initially 1 A.
+RSB1,0.22R 1% 2W,R,WSL2816_candidate,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Vishay WSL2816 family candidate; exact order code and mounting/derating to confirm. Short sense return; prototype current initially 1 A.
+SW1,DIP 4,block,DIP-8_W7.62mm,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,"Switch pairs 1-8,2-7,3-6,4-5."
+R16,10k,R,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,TQ pull-up; SW4 on enables automatic 30% idle current.
+R11,27k 1%,R,R_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,VREF upper fixed resistor.
+VR1,5k 20% multiturn,block,3296W_candidate,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Wiper strapped to upper end; lower leg with 3.3k minimum. Open resistive element can still cause high VREF: test before enable.
+C11,100nF,C,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Fit for reference filtering after divider; source DNP.
+TP1,+UR,block,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Cross mark in source; PCB has +VR / +UR pad
+TP2,GND,block,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,PCB silkscreen
+IC1,CD74HCT123M,block,SOIC-16_3.9x9.9mm_P1.27mm,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Unused trigger inputs and reset fixed low; timing capacitor between Cx and RxCx pins; test retrigger behavior.
+R14,470k 1%,R,R_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,"Typical 0.45 RC delay, effective capacitance/temperature/retrigger must be measured."
+C10,2.2uF 16V X7R,C,C_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Between IC1:14 and IC1:15; nominal RC not measured.
+T1,2N7002,block,SOT-23,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,
+R13,2.2k,R,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,
+LED_PWR,PWR,LED,LED_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Local logic rail indication.
+R10,2.2k,R,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,
+LED_RUN,INDEX,LED,LED_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,MO phase index only.
+R3,2.2k,R,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,
+LED_ALR,FAULT,LED,LED_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,"ALERT fault output, buffered."
+F1,3A DC fuse candidate,F,Fuseholder_candidate,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,DC voltage and interrupt rating/time-current curve must match source; no fuse qualification.
+D2,SS56 60V 5A,D,DO-214AB_candidate,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Series reverse-polarity barrier; thermal and forward surge checks needed.
+U2,R-78HB5.0-0.5,block,SIP-3_P2.54mm,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,"RECOM 9-72V input, 5V 500mA; separate logic rail."
+C12,2.2uF / 100V,C,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,
+C13,22uF / 16V,C,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,
+R17,390R 1% 0.25W,R,R_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Converter preload >= 10 mA for assumed 4.75 V minimum.
+R18,3.3k 1%,R,R_1206,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Lower fixed resistor. VREF computed with VREG 4.5-5.5 V.
+U3,SN74HCT14D,block,SOIC-14_3.9x8.7mm_P1.27mm,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,"Inverts all three opto outputs, active-sink input retained. MO/ALERT active-low inputs buffered. Unused input grounded."
+R19,33k 1%,R,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,
+R20,33k 1%,R,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,
+C14,100nF / 16V,C,,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,U3 local decoupling
+OC1,Vishay 6N137,block,DIP-8_W7.62mm,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,"Vishay 84732 rev 2.3: pin7 enabled high, 10 MBd component (not board speed rating); output low with input current."
+C15,100nF 16V X7R,C,C_0805,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Local 6N137 pin8/pin5 supply bypass; place close.
+OC2,Vishay 6N137,block,DIP-8_W7.62mm,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,"Vishay 84732 rev 2.3: pin7 enabled high, 10 MBd component (not board speed rating); output low with input current."
+C16,100nF 16V X7R,C,C_0805,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Local 6N137 pin8/pin5 supply bypass; place close.
+OC3,Vishay 6N137,block,DIP-8_W7.62mm,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,"Vishay 84732 rev 2.3: pin7 enabled high, 10 MBd component (not board speed rating); output low with input current."
+C17,100nF 16V X7R,C,C_0805,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Local 6N137 pin8/pin5 supply bypass; place close.
+TP3,VM,block,TestPoint_THT,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Bench diagnostic access; use appropriate isolated measurement setup.
+TP4,VLOG_5V,block,TestPoint_THT,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Bench diagnostic access; use appropriate isolated measurement setup.
+TP5,STEP,block,TestPoint_THT,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Bench diagnostic access; use appropriate isolated measurement setup.
+TP6,NFA,block,TestPoint_THT,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Bench diagnostic access; use appropriate isolated measurement setup.
+TP7,NFB,block,TestPoint_THT,FIT,REI SD24-20 R04 new engineering design; prototype not qualified,Bench diagnostic access; use appropriate isolated measurement setup.

@@ -1,0 +1,36 @@
+{
+  "schema_roundtrip": "PASS",
+  "pin_count": 193,
+  "parts": 59,
+  "nets": 44,
+  "explicit_nc": 12,
+  "vref_nominal_V": [
+    0.5445544554455446,
+    1.1756373937677054
+  ],
+  "vref_corner_V": [
+    0.47851488063660474,
+    1.4303017244821563
+  ],
+  "nominal_phase_peak_A": [
+    0.8250825082508251,
+    1.7812687784359171
+  ],
+  "phase_peak_corner_A_assumed_gain": [
+    0.6460596948288992,
+    2.4079153610810713
+  ],
+  "corner_cases": 256,
+  "vref_range_check": "PASS",
+  "opto_IF_mA_assumption": [
+    7.650765076507652,
+    12.702785430058158
+  ],
+  "opto_IF_check_assumption": "PASS",
+  "preload_mA_at_4_75V_max_R": 12.05889819751206,
+  "shunt_W_at_2A_continuous": 0.88,
+  "nominal_idle_time_s": 0.46530000000000005,
+  "native_erc": "NOT VERIFIED",
+  "physical_board": "NOT VERIFIED",
+  "source_license_for_commercial_sale": "NOT VERIFIED"
+}

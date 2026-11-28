@@ -1,0 +1,69 @@
+{
+  "status": "CAM_REVIEW_ONLY_NOT_FOR_FABRICATION",
+  "exporter": "restricted local RS-274X / Excellon geometry writer",
+  "native_kicad_gerber": "NOT VERIFIED",
+  "readback_scope": "exact normalized primitive and drill comparison against routed geometry; no external CAM parser or fab DFM",
+  "origin": "board lower-left, mm, all outputs share transform",
+  "board_mm": [
+    120,
+    85
+  ],
+  "mask_assumptions": "zero pad expansion, vias tented, mounting openings 3.2 mm; review only",
+  "omitted": "native silkscreen and fabrication/assembly outputs; no back paste (no back SMD)",
+  "files": {
+    "REI_SD24_20_R04_F_Cu.gbr": {
+      "primitives": 1146,
+      "flash_count": 251,
+      "draw_count": 895,
+      "readback": "PASS",
+      "sha256": "a6c514848fcb8610c8939237fe2f2e8db55990886971d9d796d57466bdd9d992"
+    },
+    "REI_SD24_20_R04_B_Cu.gbr": {
+      "primitives": 567,
+      "flash_count": 140,
+      "draw_count": 427,
+      "readback": "PASS",
+      "sha256": "9d9041e00d0293a0f3ee8472651b6ce5273791d595064677f42c4438db0c6931"
+    },
+    "REI_SD24_20_R04_F_Mask.gbr": {
+      "primitives": 197,
+      "flash_count": 197,
+      "draw_count": 0,
+      "readback": "PASS",
+      "sha256": "61d2c22af0a26e111c74a263d5f8b87a8e55cdf755a9570861003a43e599b332"
+    },
+    "REI_SD24_20_R04_B_Mask.gbr": {
+      "primitives": 86,
+      "flash_count": 86,
+      "draw_count": 0,
+      "readback": "PASS",
+      "sha256": "d8ed529ae3cecc06ca6731a4271e12ad488b95beefb3bc3b30c40ebd21457df5"
+    },
+    "REI_SD24_20_R04_F_Paste.gbr": {
+      "primitives": 111,
+      "flash_count": 111,
+      "draw_count": 0,
+      "readback": "PASS",
+      "sha256": "1293e71dc70c3423c14bcd0a2621a62cc1d0bf11bf4e1823c42a09d4488393a0"
+    },
+    "REI_SD24_20_R04_Edge_Cuts.gbr": {
+      "primitives": 4,
+      "flash_count": 0,
+      "draw_count": 4,
+      "readback": "PASS",
+      "sha256": "2ed459a42bc87d7e5dbc4a13cda18c0c698835d1406523bd961dc8de468c92c3"
+    },
+    "REI_SD24_20_R04_PTH.drl": {
+      "holes": 140,
+      "tools": 5,
+      "readback": "PASS",
+      "sha256": "3cd698d0ae894c5247ee7d8f6794fd75511fb1f1047df2058fe8e5219b12ffca"
+    },
+    "REI_SD24_20_R04_NPTH.drl": {
+      "holes": 4,
+      "tools": 1,
+      "readback": "PASS",
+      "sha256": "d9c395cb40fb5a42fff56ed81e6948f50271ba4928cba24ea9e33a5aa0ebd593"
+    }
+  }
+}

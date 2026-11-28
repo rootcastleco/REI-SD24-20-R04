@@ -1,0 +1,23 @@
+{
+  "method": "three-pass constrained geometric cleanup, A* multi-target shared-tree reroute at 18/32/50 grid via penalties, exact geometry re-audit",
+  "baseline_segments": 1566,
+  "optimized_segments": 1322,
+  "baseline_vias": 75,
+  "optimized_vias": 58,
+  "baseline_length_mm": 1824.863,
+  "optimized_length_mm": 1835.416,
+  "segment_reduction_percent": 15.58,
+  "via_reduction_percent": 22.67,
+  "length_change_percent": 0.578,
+  "power_trace_above_1mm_length_mm": 148.582,
+  "power_trace_max_width_mm": 1.5,
+  "minimum_copper_clearance_mm": 0.35,
+  "minimum_drill_gap_mm": 0.86619,
+  "baseline_minimum_drill_gap_mm": 0.506226,
+  "active_input_spacing_mm": 5.035,
+  "baseline_active_input_spacing_mm": 5.035,
+  "accepted_tree_nets": 12,
+  "circuit_netlist_changed": false,
+  "fabrication_release": "HOLD",
+  "tradeoff": "Weighted via reduction and trace width prioritized; total copper centerline length increases slightly."
+}

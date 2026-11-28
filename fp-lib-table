@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "REI_SD24_R04") (type "KiCad") (uri "${KIPRJMOD}/REI_SD24_R04.pretty") (options "") (descr "Provisional reconstructed footprints"))
+)
